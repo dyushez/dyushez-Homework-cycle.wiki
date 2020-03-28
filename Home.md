@@ -49,6 +49,7 @@
 Алгоритм 5: Centrality Measures
 Застосування: Centrality measures можна використовувати як особливість у будь-якій моделі машинного навчання
 Також автор радить пройти курс “Алгоритми для графів”: https://www.coursera.org/learn/big-data-graph-analytics?ranMID=40328&ranEAID=lVarvwc5BD0&ranSiteID=lVarvwc5BD0-uD3tAFL0mCUdzcfwDd6FTQ&siteID=lVarvwc5BD0-uD3tAFL0mCUdzcfwDd6FTQ&utm_content=2&utm_medium=partners&utm_source=linkshare&utm_campaign=lVarvwc5BD0
+
 Допис 3: https://medium.com/analytics-vidhya/social-network-analytics-f082f4e21b16
 Social Network Analytics
 Про автора: Шреянш Нанавати
@@ -59,8 +60,8 @@ Social Network Analytics
 У нас є різні виміри або показники, такі як:
 Вимір 1 - спільні сусіди
 Вимір 2 - Коефіцієнт Жакарда: кількість загальних сусідів, нормалізованих на загальну кількість сусідів.
-Захід 3: Розподіл ресурсів
-Захід 4: Індекс Адаміка-Адара
-Захід 5: Переважне прикріплення
+Вимір 3 - Розподіл ресурсів
+Вимір 4 - Індекс Адаміка-Адара
+Вимір 5 - Переважне прикріплення
 І за цими показниками він створює функції для прогнозування зв’язків між різними користувачами.
 
